@@ -1,0 +1,7 @@
+project_id = "crcwajjmjihxslgftsfj"
+
+[functions.extract-invoice]
+verify_jwt = false
+
+[functions.check-password]
+verify_jwt = false
